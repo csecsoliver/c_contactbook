@@ -25,7 +25,7 @@ int main(int argc, char *argv[]) {
 
     while (true) {
         char input[INPUT_LENGTH];
-        printf("Contact management\n1: List contects\n2: add contact\n3. Help\nq: quit\n\nPlease enter your choice and press enter: ");
+        printf("Contact management\n1: List contacts\n2: add contact\n3. Help\nq: quit\n\nPlease enter your choice and press enter: ");
         fgets(input, INPUT_LENGTH, stdin);
         switch (input[0]) {
             case '1':
