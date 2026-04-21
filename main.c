@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <ncurses.h>
 #define INPUT_LENGTH 100
 char *FILENAME = "contacts.csv";
 typedef struct Contact {
@@ -36,7 +35,7 @@ int main(int argc, char *argv[]) {
                 break;
             case '3':
                 printf("When adding a contact, newlines and commas act as string terminators.\n"
-                       "You can add a command line argument to chane the file the constact are save to and loaded from.\n");
+                       "You can add a command line argument to change the file the constact are save to and loaded from.\n");
                 break;
             case 'q':
                 return 0;
