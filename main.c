@@ -118,7 +118,7 @@ int add_new_entry() {
 struct citem* get_contacts() {
     struct citem *head;
     struct citem *temp;
-    head = malloc(sizeof(struct citem));
+    head = calloc(1,sizeof(struct citem));
     temp = head;
     FILE *fptr;
     fptr = fopen(FILENAME, "r");
@@ -128,7 +128,7 @@ struct citem* get_contacts() {
     }
     char lastinput[INPUT_LENGTH];
     int counter = 0;
-    while (fgets(buffer, 5 * INPUT_LENGTH + 4, fptr) != nullptr) {
+    while (fgets(buffer, 5 * INPUT_LENGTH + 4, fptr)) {
 
         int j = 0;
         for (int i = 0; buffer[i] != '\0'; i++) {
@@ -160,7 +160,7 @@ struct citem* get_contacts() {
             }
         }
         counter=0;
-        temp->next = malloc(sizeof(struct citem));
+        temp->next = calloc(1,sizeof(struct citem));
         temp = temp->next;
 
     }
